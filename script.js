@@ -62,8 +62,8 @@
 
   // ── EDIT THESE TITLES ────────────────────────────────────
   const titles = [
-    'Computer Vision Engineer',
     'AI Engineer',
+    'Computer Vision Engineer',
     'Machine Learning Engineer',
     'Deep Learning Engineer',
     'Software Engineer',
